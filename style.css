@@ -1,0 +1,879 @@
+/* ==================================================
+   BASIC RESET
+================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff9f8;
+    color: #3d3032;
+    line-height: 1.6;
+}
+
+
+/* ==================================================
+   NAVBAR
+================================================== */
+
+.navbar {
+    background-color: #f8dfe5;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 6%;
+
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #3d3032;
+    text-decoration: none;
+    font-size: 0.95rem;
+
+    transition: opacity 0.3s ease;
+}
+
+nav a:hover {
+    opacity: 0.6;
+}
+
+
+/* ==================================================
+   HERO
+================================================== */
+
+.hero {
+    min-height: calc(100vh - 80px);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 70px;
+
+    padding: 70px 8%;
+
+    position: relative;
+}
+
+.hero-text {
+    max-width: 550px;
+}
+
+.small-heading {
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+    opacity: 0.7;
+}
+
+.hero h1 {
+    font-size: clamp(3rem, 6vw, 6rem);
+    line-height: 1.05;
+    font-weight: 500;
+    margin-bottom: 25px;
+}
+
+.hero-text > p:not(.small-heading) {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+}
+
+
+/* HERO IMAGE */
+
+.hero-image {
+    width: 40%;
+    max-width: 450px;
+
+    padding: 12px;
+
+    background-color: #f8dfe5;
+}
+
+.hero-image img {
+    width: 100%;
+    height: auto;
+
+    display: block;
+}
+
+
+/* FLOATING HEART */
+
+.floating-heart {
+    position: absolute;
+
+    right: 4%;
+    top: 18%;
+
+    font-size: 2rem;
+    opacity: 0.6;
+
+    animation: floatHeart 4s ease-in-out infinite;
+}
+
+@keyframes floatHeart {
+
+    0%, 100% {
+        transform: translateY(0) rotate(-5deg);
+    }
+
+    50% {
+        transform: translateY(-15px) rotate(5deg);
+    }
+}
+
+
+/* ==================================================
+   BUTTON
+================================================== */
+
+.button {
+    display: inline-block;
+
+    background-color: #3d3032;
+    color: white;
+
+    padding: 13px 25px;
+
+    text-decoration: none;
+
+    border-radius: 30px;
+
+    transition: transform 0.3s ease;
+}
+
+.button:hover {
+    transform: translateY(-3px);
+}
+
+
+/* ==================================================
+   ABOUT / CAFE EXPERIENCE
+================================================== */
+
+.about {
+    display: flex;
+    align-items: center;
+
+    gap: 8%;
+
+    padding: 140px 10%;
+
+    background-color: #fff9f8;
+}
+
+.about-image {
+    width: 48%;
+}
+
+.about-image img {
+    width: 100%;
+
+    display: block;
+
+    aspect-ratio: 3 / 4;
+
+    object-fit: cover;
+}
+
+.about-text {
+    width: 42%;
+}
+
+.about-text h2 {
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+
+    line-height: 1.05;
+
+    font-weight: 500;
+
+    margin-bottom: 30px;
+}
+
+.about-text p:not(.small-heading) {
+    max-width: 450px;
+
+    margin-bottom: 20px;
+}
+
+
+/* ==================================================
+   NOTES WALL
+================================================== */
+
+.notes {
+    padding: 120px 6%;
+
+    background-color: #f8dfe5;
+
+    overflow: hidden;
+}
+
+
+/* NOTES HEADING */
+
+.notes-heading {
+    max-width: 700px;
+
+    margin: 0 auto 60px;
+
+    text-align: center;
+}
+
+.notes-heading h2 {
+    font-size: clamp(2.8rem, 6vw, 5rem);
+
+    line-height: 1;
+
+    font-weight: 500;
+
+    margin-bottom: 25px;
+}
+
+.notes-heading > p:not(.small-heading) {
+    max-width: 500px;
+
+    margin: auto;
+}
+
+
+/* NOTES WALL PHOTO */
+
+.notes-wall-photo {
+    position: relative;
+
+    /*
+       Smaller than before so the photograph
+       doesn't dominate the entire section.
+    */
+
+    width: min(650px, 85%);
+
+    margin: auto;
+}
+
+.notes-wall-photo img {
+    width: 100%;
+
+    height: auto;
+
+    display: block;
+
+    border: 10px solid #fff9f8;
+
+    box-shadow: 0 20px 50px rgba(61, 48, 50, 0.12);
+}
+
+
+/* ==================================================
+   DIGITAL FLOATING NOTES
+================================================== */
+
+.floating-note {
+    position: absolute;
+
+    width: 150px;
+
+    min-height: 115px;
+
+    padding: 25px 18px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    background-color: #fff8c9;
+
+    font-family: cursive;
+
+    font-size: 0.95rem;
+
+    box-shadow: 0 10px 25px rgba(61, 48, 50, 0.12);
+
+    transition: transform 0.3s ease;
+}
+
+.floating-note:hover {
+    transform: rotate(0deg) scale(1.05);
+}
+
+.note-a {
+    left: -65px;
+
+    top: 15%;
+
+    transform: rotate(-7deg);
+}
+
+.note-b {
+    right: -55px;
+
+    bottom: 12%;
+
+    transform: rotate(6deg);
+}
+
+
+/* ==================================================
+   NOTES BOTTOM
+================================================== */
+
+.notes-bottom {
+    text-align: center;
+
+    margin-top: 60px;
+}
+
+.notes-bottom p {
+    font-size: 1.3rem;
+
+    margin-bottom: 20px;
+}
+
+.note-button {
+    border: none;
+
+    background-color: #3d3032;
+
+    color: white;
+
+    padding: 14px 28px;
+
+    border-radius: 30px;
+
+    font-size: 1rem;
+
+    cursor: pointer;
+
+    transition: transform 0.3s ease;
+}
+
+.note-button:hover {
+    transform: translateY(-3px);
+}
+
+
+/* ==================================================
+   MENU
+================================================== */
+
+/* ------------------------------
+   MENU
+------------------------------ */
+
+.menu {
+    background-color: #fff9f8;
+    padding: 130px 8%;
+}
+
+
+/* MENU HEADING */
+
+.menu-heading {
+    max-width: 650px;
+    margin: 0 auto 70px;
+    text-align: center;
+}
+
+.menu-heading h2 {
+    font-size: clamp(2.8rem, 6vw, 5rem);
+    line-height: 1;
+    font-weight: 500;
+    margin-bottom: 25px;
+}
+
+.menu-heading > p:not(.small-heading) {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+
+/* MENU CARDS */
+
+.menu-grid {
+    max-width: 1100px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 25px;
+}
+
+
+/* INDIVIDUAL CARD */
+
+.menu-card {
+    background-color: #f8dfe5;
+
+    padding: 40px;
+
+    min-height: 350px;
+
+    border: 1px solid rgba(61, 48, 50, 0.08);
+
+    position: relative;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.menu-card:hover {
+    transform: translateY(-7px);
+
+    box-shadow: 0 18px 35px rgba(61, 48, 50, 0.10);
+}
+
+
+/* ICON */
+
+.menu-icon {
+    font-size: 2.2rem;
+
+    display: block;
+
+    margin-bottom: 18px;
+}
+
+
+/* CARD TITLE */
+
+.menu-card h3 {
+    font-size: 1.8rem;
+
+    font-weight: 500;
+
+    margin-bottom: 5px;
+}
+
+
+/* CARD DESCRIPTION */
+
+.menu-description {
+    font-size: 0.9rem;
+
+    opacity: 0.65;
+
+    margin-bottom: 28px;
+}
+
+
+/* MENU ITEMS */
+
+.menu-items {
+    border-top: 1px solid rgba(61, 48, 50, 0.15);
+
+    padding-top: 10px;
+}
+
+.menu-items div {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 20px;
+
+    padding: 11px 0;
+
+    border-bottom: 1px solid rgba(61, 48, 50, 0.08);
+
+    font-size: 0.95rem;
+}
+
+.menu-items strong {
+    font-weight: 500;
+
+    white-space: nowrap;
+}
+
+
+/* BOTTOM CTA */
+
+.menu-bottom {
+    text-align: center;
+
+    margin-top: 70px;
+}
+
+.menu-bottom p {
+    margin-bottom: 20px;
+}
+
+
+/* ==================================================
+   VISIT
+================================================== */
+
+.visit {
+    background-color: #f1cbd4;
+
+    text-align: center;
+
+    padding: 120px 20px;
+}
+
+.visit h2 {
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    line-height: 1.2;
+    font-weight: 500;
+    margin-bottom: 25px;
+}
+
+.menu {
+    background-color: #fff9f8;
+}
+
+.visit {
+    background-color: #f1cbd4;
+}
+
+footer {
+    background-color: #3d3032;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+footer h3 {
+    margin-bottom: 10px;
+}
+
+footer p {
+    margin-bottom: 8px;
+    opacity: 0.8;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+
+    display: block;
+    width: fit-content;
+
+    margin: 0 auto 15px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+/* ------------------------------
+   DIGITAL NOTE FORM
+------------------------------ */
+
+.note-form {
+    position: fixed;
+
+    inset: 0;
+
+    background: rgba(61, 48, 50, 0.35);
+
+    display: none;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+
+    z-index: 1000;
+
+    backdrop-filter: blur(4px);
+}
+
+
+/* SHOW FORM */
+
+.note-form.active {
+    display: flex;
+}
+
+
+/* FORM BOX */
+
+.note-form-content {
+    width: min(450px, 100%);
+
+    background-color: #fff8c9;
+
+    padding: 45px 40px;
+
+    position: relative;
+
+    box-shadow: 0 20px 60px rgba(61, 48, 50, 0.2);
+
+    transform: rotate(-1deg);
+
+    animation: noteAppear 0.3s ease;
+}
+
+
+@keyframes noteAppear {
+
+    from {
+        opacity: 0;
+        transform: scale(0.9) rotate(-3deg);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1) rotate(-1deg);
+    }
+
+}
+
+
+/* CLOSE BUTTON */
+
+.close-note {
+    position: absolute;
+
+    top: 12px;
+    right: 16px;
+
+    border: none;
+
+    background: transparent;
+
+    font-size: 1.8rem;
+
+    color: #3d3032;
+
+    cursor: pointer;
+}
+
+
+/* HEADING */
+
+.note-form-content h3 {
+    font-size: 2rem;
+
+    font-weight: 500;
+
+    margin-bottom: 8px;
+}
+
+.note-form-content > p:not(.small-heading) {
+    margin-bottom: 20px;
+}
+
+
+/* TEXT AREA */
+
+#noteInput {
+    width: 100%;
+
+    min-height: 130px;
+
+    resize: none;
+
+    border: 1px solid rgba(61, 48, 50, 0.2);
+
+    background-color: rgba(255, 255, 255, 0.5);
+
+    padding: 15px;
+
+    font-family: cursive;
+
+    font-size: 1rem;
+
+    color: #3d3032;
+
+    outline: none;
+}
+
+#noteInput:focus {
+    border-color: #3d3032;
+}
+
+
+/* FORM BOTTOM */
+
+.note-form-bottom {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    margin-top: 15px;
+}
+
+#characterCount {
+    font-size: 0.8rem;
+
+    opacity: 0.6;
+}
+
+
+/* PIN BUTTON */
+
+.pin-note-button {
+    border: none;
+
+    background-color: #3d3032;
+
+    color: white;
+
+    padding: 12px 22px;
+
+    border-radius: 30px;
+
+    cursor: pointer;
+
+    transition: transform 0.3s ease;
+}
+
+.pin-note-button:hover {
+    transform: translateY(-3px);
+}
+/* ------------------------------
+   NEW DIGITAL NOTES
+------------------------------ */
+
+/* ------------------------------
+   NEW DIGITAL NOTES
+------------------------------ */
+
+/* ------------------------------
+   DIGITAL NOTES AROUND PHOTO
+------------------------------ */
+
+#newNotes {
+    position: absolute;
+    inset: 0;
+
+    pointer-events: none;
+
+    z-index: 20;
+}
+
+.user-note {
+    position: absolute;
+
+    width: 150px;
+    min-height: 110px;
+
+    padding: 22px 18px;
+
+    background-color: #fff8c9;
+
+    color: #3d3032;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    font-family: cursive;
+    font-size: 0.95rem;
+    line-height: 1.4;
+
+    box-shadow: 0 10px 25px rgba(61, 48, 50, 0.15);
+
+    animation: notePop 0.5s ease;
+
+    z-index: 20;
+}
+
+@keyframes notePop {
+
+    from {
+        opacity: 0;
+        transform: scale(0.6) rotate(-8deg);
+    }
+
+    to {
+        opacity: 1;
+    }
+
+}
+#newNotes {
+    position: absolute;
+    inset: 0;
+
+    pointer-events: none;
+
+    z-index: 20;
+}
+
+.user-note {
+    position: absolute;
+
+    width: 150px;
+    min-height: 110px;
+
+    padding: 22px 18px;
+
+    background-color: #fff8c9;
+    color: #3d3032;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    font-family: cursive;
+    font-size: 0.95rem;
+    line-height: 1.4;
+
+    box-shadow: 0 10px 25px rgba(61, 48, 50, 0.15);
+
+    z-index: 20;
+
+    animation: notePop 0.5s ease;
+}
+
+@keyframes notePop {
+
+    from {
+        opacity: 0;
+        transform: scale(0.6) rotate(-8deg);
+    }
+
+    to {
+        opacity: 1;
+    }
+
+}
+@media (max-width: 768px) {
+
+    .user-note {
+        width: 125px;
+        min-height: 90px;
+        padding: 18px 12px;
+        font-size: 0.85rem;
+    }
+
+}

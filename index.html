@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cups And Connection</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo">Cups And Connection</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#notes">Notes</a>
+            <a href="#menu">Menu</a>
+            <a href="#visit">Visit</a>
+        </nav>
+    </header>
+
+
+    <!-- HERO -->
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-text">
+                <p class="small-heading">COFFEE • CONVERSATIONS • CONNECTIONS</p>
+
+                <h1>A little place<br>to feel at home.</h1>
+
+                <p>
+                    Coffee, good food and little moments
+                    worth remembering.
+                </p>
+
+                <a href="#visit" class="button">Come Visit Us</a>
+            </div>
+
+
+            <div class="hero-image">
+                <img src="wall page.png" alt="Inside Cups And Connection cafe">
+            </div>
+            <div class="floating-heart">♡</div>
+        </section>
+
+
+        <!-- ABOUT -->
+        <section class="about" id="about">
+
+    <div class="about-image">
+        <img src="image2.png"
+             alt="Cozy corner inside Cups And Connection cafe">
+    </div>
+
+    <div class="about-text">
+
+        <p class="small-heading">WELCOME TO CUPS AND CONNECTION</p>
+
+        <h2>Come in.<br>Get comfortable.</h2>
+
+        <p>
+            A cozy little space made for coffee,
+            conversations, games and moments
+            worth remembering.
+        </p>
+
+        <p>
+            Sometimes you come for the coffee.
+            Sometimes you stay for the connection.
+        </p>
+
+    </div>
+
+</section>
+
+
+        <!-- NOTES -->
+        <!-- NOTES WALL -->
+<section class="notes" id="notes">
+
+    <div class="notes-heading">
+
+        <p class="small-heading">WORDS LEFT BEHIND</p>
+
+        <h2>Leave a little<br>something behind.</h2>
+
+        <p>
+            Every little note on our wall is a memory
+            from someone who stopped by.
+        </p>
+
+    </div>
+
+
+    <div class="notes-wall-photo">
+
+    <img src="wall notes.jpg"
+         alt="Customer notes and decorated mirror at Cups And Connection">
+
+    <div class="floating-note note-a">
+        Stay a little longer ♡
+    </div>
+
+    <div class="floating-note note-b">
+        Good times live here.
+    </div>
+
+    <div id="newNotes"></div>
+
+</div>
+
+
+    <div class="notes-bottom">
+
+        <p>What would you leave behind?</p>
+
+        <button class="note-button" id="leaveNoteButton">
+    Leave a note ♡
+</button>
+
+<div class="note-form" id="noteForm">
+
+    <div class="note-form-content">
+
+        <button class="close-note" id="closeNote">
+            ×
+        </button>
+
+        <p class="small-heading">A LITTLE SOMETHING</p>
+
+        <h3>Leave a note ♡</h3>
+
+        <p>
+            What would you like to leave behind?
+        </p>
+
+        <textarea
+            id="noteInput"
+            placeholder="Write something sweet..."
+            maxlength="120">
+        </textarea>
+
+        <div class="note-form-bottom">
+
+            <span id="characterCount">0 / 120</span>
+
+            <button class="pin-note-button" id="pinNote">
+                Pin it ♡
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+    </div>
+
+</section>
+
+
+        <!-- MENU -->
+<section class="menu" id="menu">
+
+    <div class="menu-heading">
+
+        <p class="small-heading">SOMETHING FOR EVERY MOOD</p>
+
+        <h2>A little taste<br>of what's waiting.</h2>
+
+        <p>
+            From a cup of coffee to something sweet,
+            there's always something worth staying for.
+        </p>
+
+    </div>
+
+
+    <div class="menu-grid">
+
+        <!-- COFFEE -->
+        <div class="menu-card">
+
+            <span class="menu-icon">☕</span>
+
+            <h3>Sip & Savor</h3>
+
+            <p class="menu-description">
+                Coffee, tea, coolers & shakes
+            </p>
+
+            <div class="menu-items">
+                <div>
+                    <span>Americano</span>
+                    <strong>₹69</strong>
+                </div>
+
+                <div>
+                    <span>Cappuccino</span>
+                    <strong>₹79</strong>
+                </div>
+
+                <div>
+                    <span>Latte</span>
+                    <strong>₹89</strong>
+                </div>
+
+                <div>
+                    <span>Cold Coffee</span>
+                    <strong>₹129 / ₹149</strong>
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- QUICK BITES -->
+        <div class="menu-card">
+
+            <span class="menu-icon">🍟</span>
+
+            <h3>Quick Bites</h3>
+
+            <p class="menu-description">
+                Crispy, cheesy & made to share
+            </p>
+
+            <div class="menu-items">
+
+                <div>
+                    <span>Classic Salted Fries</span>
+                    <strong>₹90</strong>
+                </div>
+
+                <div>
+                    <span>Spicy Peri Peri Fries</span>
+                    <strong>₹109</strong>
+                </div>
+
+                <div>
+                    <span>Nachos with Salsa</span>
+                    <strong>₹109</strong>
+                </div>
+
+                <div>
+                    <span>Crispy Honey Chilli Potato</span>
+                    <strong>₹189</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- HANDHELDS -->
+        <div class="menu-card">
+
+            <span class="menu-icon">🥪</span>
+
+            <h3>Café Favorites</h3>
+
+            <p class="menu-description">
+                Sandwiches, burgers, rolls & Maggi
+            </p>
+
+            <div class="menu-items">
+
+                <div>
+                    <span>Plain Veg Sandwich</span>
+                    <strong>₹49</strong>
+                </div>
+
+                <div>
+                    <span>Chicken Cheese Toast</span>
+                    <strong>₹149</strong>
+                </div>
+
+                <div>
+                    <span>Kathi Roll</span>
+                    <strong>₹149</strong>
+                </div>
+
+                <div>
+                    <span>UFO Burger</span>
+                    <strong>₹119</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- HEARTY PLATES -->
+        <div class="menu-card">
+
+            <span class="menu-icon">🍕</span>
+
+            <h3>Hearty Plates</h3>
+
+            <p class="menu-description">
+                Pastas, pizzas & salads
+            </p>
+
+            <div class="menu-items">
+
+                <div>
+                    <span>Desi Pasta</span>
+                    <strong>₹179</strong>
+                </div>
+
+                <div>
+                    <span>White Sauce Penne Pasta</span>
+                    <strong>₹189</strong>
+                </div>
+
+                <div>
+                    <span>Margherita Pizza</span>
+                    <strong>₹109 / ₹179</strong>
+                </div>
+
+                <div>
+                    <span>Salad Bowl</span>
+                    <strong>₹249</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- DESSERTS -->
+        <div class="menu-card">
+
+            <span class="menu-icon">🍰</span>
+
+            <h3>Sweet Endings</h3>
+
+            <p class="menu-description">
+                Pastries, ice cream, cookies & waffles
+            </p>
+
+            <div class="menu-items">
+
+                <div>
+                    <span>Nutella Cupcake</span>
+                    <strong>₹69</strong>
+                </div>
+
+                <div>
+                    <span>Blue Berry Cream Cake</span>
+                    <strong>₹100</strong>
+                </div>
+
+                <div>
+                    <span>Brownie with Ice Cream</span>
+                    <strong>₹149</strong>
+                </div>
+
+                <div>
+                    <span>Naked Nutella Waffle</span>
+                    <strong>₹139</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="menu-bottom">
+
+        <p>
+            Craving something specific?
+        </p>
+
+        <a href="https://www.zomato.com/mumbai/cups-and-connection-boisar"
+           target="_blank"
+           class="button">
+            View Full Menu & Order
+        </a>
+
+    </div>
+
+</section>
+
+
+        <!-- VISIT -->
+        <section class="visit" id="visit">
+
+            <p class="small-heading">COME SAY HELLO</p>
+
+            <h2>Your next coffee break is waiting.</h2>
+
+            <p>001,Building No G4, Shop, Yashwant Shrusti Rd, Srishti, Boisar, Khaira, Maharashtra 401501</p>
+
+            <p>Open daily: 11:00 AM – 10:30 PM</p>
+
+            <p>Call us: 077588 31820</p>
+
+        <a href="https://www.google.com/maps/place/cups+and+connection/data=!4m2!3m1!1s0x3be71f342b7d2a27:0x6fd7e45d2469794f?sa=X&ved=1t:242&ictx=111"
+        target="_blank"
+        class="button">
+        Get Directions
+        </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+        <footer>
+
+            <h3>Cups And Connection</h3>
+
+            <p>Coffee • Conversations • Connections</p>
+
+            <a href="https://www.instagram.com/cups_and_connection/?hl=en" target="_blank">
+            Instagram
+            </a>
+
+            <p>© 2026 Cups And Connection</p>
+
+</footer>
+<script>
+
+    const leaveNoteButton = document.getElementById("leaveNoteButton");
+    const noteForm = document.getElementById("noteForm");
+    const closeNote = document.getElementById("closeNote");
+    const pinNote = document.getElementById("pinNote");
+    const noteInput = document.getElementById("noteInput");
+    const characterCount = document.getElementById("characterCount");
+    const newNotes = document.getElementById("newNotes");
+
+    // Keeps track of which position comes next
+    let noteNumber = 0;
+
+
+    // ------------------------------
+    // OPEN NOTE FORM
+    // ------------------------------
+
+    leaveNoteButton.addEventListener("click", function () {
+
+        noteForm.classList.add("active");
+
+        noteInput.focus();
+
+    });
+
+
+    // ------------------------------
+    // CLOSE NOTE FORM
+    // ------------------------------
+
+    closeNote.addEventListener("click", function () {
+
+        noteForm.classList.remove("active");
+
+    });
+
+
+    // ------------------------------
+    // CLOSE WHEN CLICKING OUTSIDE
+    // ------------------------------
+
+    noteForm.addEventListener("click", function (event) {
+
+        if (event.target === noteForm) {
+
+            noteForm.classList.remove("active");
+
+        }
+
+    });
+
+
+    // ------------------------------
+    // CHARACTER COUNTER
+    // ------------------------------
+
+    noteInput.addEventListener("input", function () {
+
+        characterCount.textContent =
+            noteInput.value.length + " / 120";
+
+    });
+
+
+    // ------------------------------
+    // PIN NOTE
+    // ------------------------------
+
+    pinNote.addEventListener("click", function () {
+
+        const note = noteInput.value.trim();
+
+
+        if (note === "") {
+
+            alert("Write a little something first ♡");
+
+            noteInput.focus();
+
+            return;
+
+        }
+
+
+        // Create note
+
+        const newNote = document.createElement("div");
+
+        newNote.classList.add("user-note");
+
+        newNote.textContent = note;
+
+
+        // Add note to wall
+
+        newNotes.appendChild(newNote);
+
+
+        // ------------------------------
+        // NOTE POSITIONS
+        // ------------------------------
+
+        const isMobile = window.innerWidth <= 768;
+
+
+        if (isMobile) {
+
+            const mobilePositions = [
+
+                {
+                    top: "-30px",
+                    left: "5%"
+                },
+
+                {
+                    top: "-30px",
+                    right: "5%"
+                },
+
+                {
+                    bottom: "-30px",
+                    left: "5%"
+                },
+
+                {
+                    bottom: "-30px",
+                    right: "5%"
+                }
+
+            ];
+
+
+            const position =
+                mobilePositions[
+                    noteNumber % mobilePositions.length
+                ];
+
+
+            Object.assign(newNote.style, position);
+
+        }
+
+
+        else {
+
+            const desktopPositions = [
+
+                {
+                    top: "-40px",
+                    left: "5%"
+                },
+
+                {
+                    top: "-40px",
+                    right: "8%"
+                },
+
+                {
+                    top: "25%",
+                    left: "-75px"
+                },
+
+                {
+                    top: "25%",
+                    right: "-75px"
+                },
+
+                {
+                    bottom: "-40px",
+                    left: "30%"
+                },
+
+                {
+                    bottom: "-40px",
+                    right: "15%"
+                }
+
+            ];
+
+
+            const position =
+                desktopPositions[
+                    noteNumber % desktopPositions.length
+                ];
+
+
+            Object.assign(newNote.style, position);
+
+        }
+
+
+        // ------------------------------
+        // ROTATION
+        // ------------------------------
+
+        const rotations = [-5, 4, -3, 5, -4, 3];
+
+        newNote.style.transform =
+            `rotate(${rotations[noteNumber % rotations.length]}deg)`;
+
+
+        // Move to the next position
+
+        noteNumber++;
+
+
+        // ------------------------------
+        // RESET
+        // ------------------------------
+
+        noteInput.value = "";
+
+        characterCount.textContent = "0 / 120";
+
+        noteForm.classList.remove("active");
+
+    });
+
+</script>
+
+</body>
+</html>
+</body>
+</html>
